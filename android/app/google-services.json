@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "359275325793",
+    "firebase_url": "https://fir-chat-519b4-default-rtdb.firebaseio.com",
+    "project_id": "fir-chat-519b4",
+    "storage_bucket": "fir-chat-519b4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:359275325793:android:b64d8bae7a9e49d326bd20",
+        "android_client_info": {
+          "package_name": "com.firebasechatapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASuJuKuwHuhMV-YpVabQkCbKb05pptyAA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
